@@ -3,15 +3,13 @@
 
 - 🌱 I’m currently strengthening my knowledge on **React**
 
-- 📝 I regularly teach web development on [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@mwall0h)
-
 - 📄 Know about my experiences [Portfolio](https://mwalloh.github.io/MyPortfolio/)
 
 - ⚡ Fun fact : **I love working when the whole world is asleep and quiet.**
 
 
 ## 🌐 Socials:
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@mwall0h) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jimochieng64@gmail.com) <a href="https://linkedin.com/in/mwalloh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mwalloh" height="30" width="40" /></a> <a href="https://stackoverflow.com/users/32417660" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="32417660" height="30" width="40" /></a>
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jimochieng64@gmail.com) <a href="https://linkedin.com/in/mwalloh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mwalloh" height="30" width="40" /></a> <a href="https://stackoverflow.com/users/32417660" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="32417660" height="30" width="40" /></a>
 
 
 
