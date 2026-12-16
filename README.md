@@ -1,11 +1,15 @@
-<h1 align="center">Hi 👋, I'm Jim 🌟</h1>
+<h1 align="center">Ola 👋, I'm Jim 🌟</h1>
 <h3 align="center">A passionate Junior Software Developer and Engineer</h3>
 
-- 🌱 I’m currently strengthening my knowledge on **React**
+- 🔭 I’m currently strengthening my front-end skills on **React** through beginner practice-based projects
 
+- 🌱 I’m currently learning Python’s **Flask**
+ 
 - 📄 Know about my experiences [Portfolio](https://mwalloh.github.io/MyPortfolio/)
 
-- ⚡ Fun fact : **I love working when the whole world is asleep and quiet.**
+- 💬 Ask me about **Programming & Web Development for Beginners**, I’ll try my best to answer all of your queries
+
+- ⚡ Fun fact is that I focus more when the whole world is asleep
 
 
 ## 🌐 Socials:
